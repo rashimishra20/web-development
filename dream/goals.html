@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Tracker - Goals</title>
+<link rel="stylesheet" href="css/goals.css">
+</head>
+<body>
+   <nav class="navbar">
+    <div class="logo">Dream Tracker</div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Login</a></li>
+        <li><a href="goals.html">Home</a></li>
+        <li><a href="quiz.html">Personality Quiz</a></li>
+        <li><a href="journal.html">Journal</a></li>
+    </ul>
+</nav>
+
+
+    <header>
+        <h1>Choose Your Goals</h1>
+    </header>
+
+
+
+<section class="moodboard-section">
+    <div class="moodboard">
+        <div class="polaroid" data-goal="fitness">
+            <img src="https://thumbs.dreamstime.com/b/fitness-female-model-doing-cardio-exercise-morning-full-length-healthy-woman-running-outdoors-103922566.jpg" alt="">
+            <p>Fitness</p>
+        </div>
+        <div class="polaroid" data-goal="Study Better">
+            <img src="https://img.freepik.com/free-photo/women-education-notes-studying-nature-workplace_1418-88.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+            <p>Study Better</p>
+        </div>
+        <div class="polaroid" data-goal="Learn a Skill">
+            <img src="https://media.istockphoto.com/id/1484313477/photo/skills-learning-personal-development-finance-competency-business-concept.webp?a=1&b=1&s=612x612&w=0&k=20&c=TXgp0hc7om8aExlth3AJr5z4bCOK8vD30m6QafxHBf0=" alt="">
+            <p>Learn a Skill</p>
+        </div>
+        <div class="polaroid" data-goal="Mindfulness">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/029/320/745/small/ai-generative-of-a-man-practicing-mindfulness-and-meditation-in-a-peaceful-natural-environment-sony-a7s-realistic-image-ultra-hd-high-design-very-detailed-free-photo.jpg" alt="">
+            <p>Mindfulness</p>
+        </div>
+        <div class="polaroid" data-goal="Career Growth">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/006/800/943/small/illustration-search-for-solutions-thought-is-reachable-career-growth-man-goes-the-path-to-success-with-idea-and-concept-flat-color-icons-business-vector.jpg" alt="">
+            <p>Career Growth</p>
+        </div>
+         <div class="polaroid" data-goal="Spiritual & Emotional Balance">
+            <img src="https://thumbs.dreamstime.com/b/holistic-wellness-concept-physical-mental-emotional-creative-aspects-explore-spiritual-balanced-life-health-414023123.jpg">
+            <p>Spiritual & Emotional Balance</p>
+        </div>
+    </div>
+
+    <a href="roadmap.html"><button>Generate Roadmap →</button></a>
+</section>
+<!-- Modal Popup for Roadmap -->
+<div id="roadmapModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="goalTitle">Goal Roadmap</h2>
+        <div id="roadmapSteps"></div>
+    </div>
+</div>
+
+<script src="js/roadmap.js"></script>
+
+
+</body>
+</html>
